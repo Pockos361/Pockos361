@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm Pockos361 🍵
 
-<!--
-**Pockos361/Pockos361** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Terminal dweller. Computer science student.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a computer science student. Stay curious. Based in Frankfurt, Germany.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Julia, Swift, Go & PostgreSQL, Swift & iOS, JavaScript.
+
+_Happy coding!_
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
